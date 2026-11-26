@@ -1,12 +1,14 @@
-# World news front page, 26 November 2026
+# makefun-news-image-20261126
 
-Entry for make.fun's news-image-20261126 bounty: one 1024x1024 PNG summing
-up the world news of Thursday 26 November 2026.
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/983022631/makefun-news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/983022631/makefun-news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
-- `draw.py` draws the front page with PIL and writes `entry.png`
-  (deterministic: two runs produce identical bytes).
-- `main.py` (stdlib only) copies the committed `entry.png` to the output
-  directory the harness provides.
+World news front page, 26 November 2026: one 1024x1024 PNG summing up the
+world news of Thursday 26 November 2026. `draw.py` draws the front page with
+PIL and writes `entry.png` (deterministic: two runs produce identical bytes);
+`main.py` (stdlib only) copies the committed `entry.png` to the output
+directory the harness provides.
 
 Headlines, each checked against wire reporting of the day:
 
@@ -22,3 +24,13 @@ Headlines, each checked against wire reporting of the day:
   (Reuters, AP).
 - Briefs: Cairo-area highway fire kills at least 30; FedEx cargo jet
   overruns Miami runway; EU leaders meet in Brussels.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=76bwm2a6&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
